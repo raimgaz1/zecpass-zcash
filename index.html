@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZecPass — anonymous access passes on Zcash</title>
+<meta name="claude:search" content="ZecPass is a working web app for anonymous event and club passes paid with Zcash. An organizer creates an event, a guest pays through a ZIP-321 payment request whose shielded memo carries a fresh public key, and the door verifies a signed challenge. It also decodes Unified Addresses and viewing keys. Dark interface with gold accents, tabs for each step.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">ⓩ</span> ZecPass</div>
+  <p class="tag">Anonymous event &amp; club passes. Pay privately with Zcash, enter by proving you own the pass. No names, no phone numbers, no database of people.</p>
+  <nav id="tabs">
+    <button data-tab="org" class="active">1 · Organizer</button>
+    <button data-tab="att">2 · Attendee</button>
+    <button data-tab="guests">3 · Guest list</button>
+    <button data-tab="door">4 · Door check</button>
+    <button data-tab="keys">Viewing-key checker</button>
+  </nav>
+</header>
+
+<main>
+<!-- 1 Organizer -->
+<section id="org" class="panel active">
+  <h2>Create an event</h2>
+  <p class="hint">Use a <b>shielded</b> testnet address from your wallet (Zashi, Zingo, YWallet). Memos only exist in shielded pools, so transparent addresses are refused.</p>
+  <label>Event name <input id="evName" value="Zcash Build Weekend Afterparty" maxlength="60"></label>
+  <label>Your shielded address (Unified or Sapling)
+    <textarea id="evAddr" rows="3" spellcheck="false"></textarea></label>
+  <div id="addrInfo" class="info"></div>
+  <label>Pass price, ZEC (testnet TAZ) <input id="evAmount" value="0.001"></label>
+  <button id="btnCreate" class="primary">Create event</button>
+  <div id="evOut" class="out hidden">
+    <h3>Share this link with guests</h3>
+    <div class="row"><input id="evLink" readonly><button id="btnCopyLink">Copy</button></div>
+    <p class="hint">Event <code id="evIdShow"></code>. The link only contains the event name, your address and the price.</p>
+  </div>
+</section>
+
+<!-- 2 Attendee -->
+<section id="att" class="panel">
+  <h2>Get a pass</h2>
+  <div id="attNoEvent" class="info">Open an event link from an organizer (or create one in step 1).</div>
+  <div id="attEvent" class="hidden">
+    <div class="card"><b id="attEvName"></b><br><span class="hint">Price <span id="attEvAmount"></span> ZEC · pays to <code id="attEvAddr"></code></span></div>
+    <label>Private note to the organizer (optional, travels encrypted in the memo)
+      <input id="attNote" maxlength="200" placeholder="e.g. vegetarian, +1 guest"></label>
+    <button id="btnPass" class="primary">Create my pass</button>
+    <div id="attPay" class="out hidden">
+      <h3>Pay with any Zcash wallet</h3>
+      <p class="hint">Your phone made a new Ed25519 key. Only its <b>public</b> half goes into the shielded memo. The private half stays on this device.</p>
+      <div class="split">
+        <div id="qrPay" class="qr"></div>
+        <div>
+          <div class="kv"><span>Pass ID</span><b id="attTag"></b></div>
+          <div class="kv"><span>Memo</span><code id="attMemo" class="wrap"></code></div>
+          <div class="row"><a id="payLink" class="btn primary">Open in wallet</a><button id="btnCopyUri">Copy zcash: URI</button></div>
+          <button id="btnSimPay" class="ghost">Demo only: simulate that the organizer received this payment</button>
+        </div>
+      </div>
+    </div>
+    <div id="attProve" class="out hidden">
+      <h3>At the door</h3>
+      <label>Challenge shown by the door <input id="attChallenge" placeholder="24 hex characters" spellcheck="false"></label>
+      <button id="btnSign" class="primary">Sign and show proof</button>
+      <div id="attErr" class="hint"></div>
+      <div id="proofOut" class="hidden split">
+        <div id="qrProof" class="qr"></div>
+        <div><code id="proofText" class="wrap"></code><div class="row"><button id="btnCopyProof">Copy proof</button></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 Guest list -->
+<section id="guests" class="panel">
+  <h2>Guest list from shielded memos</h2>
+  <p class="hint">Copy the memos of incoming payments from your wallet (or a wallet export) and paste them here. Only ZecPass memos for this event are read; nothing is uploaded.</p>
+  <div id="glEvent" class="info"></div>
+  <textarea id="glText" rows="6" spellcheck="false" placeholder="ZECPASS:1:...."></textarea>
+  <button id="btnImport" class="primary">Read memos</button>
+  <div id="glOut"></div>
+</section>
+
+<!-- 4 Door -->
+<section id="door" class="panel">
+  <h2>Door check</h2>
+  <p class="hint">Show the challenge to the guest. They sign it on their phone. A screenshot of an old proof does not work: every guest gets a fresh challenge and each pass enters once.</p>
+  <div class="split">
+    <div id="qrChallenge" class="qr"></div>
+    <div>
+      <div class="kv"><span>Challenge</span><b id="doorChallenge" class="mono big"></b></div>
+      <button id="btnNewCh">New challenge</button>
+      <label>Guest's proof <textarea id="doorProof" rows="3" spellcheck="false"></textarea></label>
+      <div class="row"><button id="btnVerify" class="primary">Verify</button><button id="btnScan" class="hidden">Scan QR</button></div>
+      <video id="scanVideo" class="hidden" playsinline muted></video>
+    </div>
+  </div>
+  <div id="doorResult" class="result hidden"></div>
+  <p class="hint" id="doorStats"></p>
+</section>
+
+<!-- Keys -->
+<section id="keys" class="panel">
+  <h2>Viewing-key checker</h2>
+  <p class="hint">Door volunteers do not need your wallet. Give them a <b>Unified Incoming Viewing Key</b>: with it a watch-only wallet sees incoming payments and memos (the guest list) but can never spend. Paste a key to check what it can do. This runs only in your browser.</p>
+  <textarea id="keyText" rows="4" spellcheck="false" placeholder="uivktest1... / uviewtest1... / utest1..."></textarea>
+  <div class="row"><button id="btnKey" class="primary">Check</button><button id="btnKeyDemo" class="ghost">Use an official test-vector key</button></div>
+  <div id="keyOut"></div>
+</section>
+</main>
+
+<footer>Open source (MIT) · runs fully in your browser · testnet first · <a href="https://zips.z.cash/zip-0321">ZIP-321</a> · <a href="https://zips.z.cash/zip-0316">ZIP-316</a> · <a href="https://zips.z.cash/zip-0302">ZIP-302</a></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

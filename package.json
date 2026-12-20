@@ -1,0 +1,10 @@
+{
+  "name": "zecpass",
+  "version": "1.0.0",
+  "description": "Anonymous event and club passes on Zcash: shielded memos, ZIP-321 payment requests, ZIP-316 Unified Address and viewing-key decoding, Ed25519 door proofs",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.mjs", "test": "node --test test/*.test.mjs" },
+  "dependencies": {}
+}

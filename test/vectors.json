@@ -1,0 +1,324 @@
+{
+ "license_note": "Subset of the official Zcash test vectors (MIT/Apache-2.0), see source fields.",
+ "blake2b": {
+  "source": "RFC 7693 Appendix A (abc), BLAKE2 reference KAT blake2b-kat.txt (keyed), others computed with Python hashlib.blake2b",
+  "cases": [
+   {
+    "input_utf8": "abc",
+    "outLen": 64,
+    "hex": "ba80a53f981c4d0d6a2797b69f12f6e94c212f14685ac4b74b12bb6fdbffa2d17d87c5392aab792dc252d5de4533cc9518d38aa8dbf1925ab92386edd4009923"
+   },
+   {
+    "input_utf8": "",
+    "outLen": 64,
+    "hex": "786a02f742015903c6c6fd852552d272912f4740e15847618a86e217f71f5419d25e1031afee585313896444934eb04b903a685b1448b755d56f701afe9be2ce"
+   },
+   {
+    "input_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+    "outLen": 32,
+    "personal_utf8": "ZcashTestPers",
+    "hex": "ea749d5448fc74a355feafeb2a55ee258161c52060a690c68217d7780e1b2fec"
+   },
+   {
+    "input_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfe",
+    "outLen": 64,
+    "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+    "hex": "142709d62e28fcccd0af97fad0f8465b971e82201dc51070faa0372aa43e92484be1c1e73ba10906d5d1853db6a4106e0a7bf9800d373d6dee2d46d62ef2a461"
+   },
+   {
+    "input_hex": "6161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161",
+    "outLen": 20,
+    "hex": "353a80c4a604c3e7897991a345a45133f80c4a55"
+   }
+  ]
+ },
+ "f4jumble": {
+  "source": "https://github.com/zcash/zcash-test-vectors/blob/master/test-vectors/json/f4jumble.json (rows 0-4)",
+  "rows": [
+   {
+    "normal": "5d7a8f739a2d9e945b0ce152a8049e294c4d6e66b164939daffa2ef6ee6921481cdd86b3cc4318d9614fc820905d042b",
+    "jumbled": "0304d029141b995da5387c125970673504d6c764d91ea6c082123770c7139ccd88ee27368cd0c0921a0444c8e5858d22"
+   },
+   {
+    "normal": "b1ef9ca3f24988c7b3534201cfb1cd8dbf69b8250c18ef41294ca97993db546c1fe01f7e9c8e36d6a5e29d4e30a73594bf5098421c69378af1e40f64e125946f",
+    "jumbled": "5271fa3321f3adbcfb075196883d542b438ec6339176537daf859841fe6a56222bff76d1662b5509a9e1079e446eeedd2e683c31aae3ee1851d7954328526be1"
+   },
+   {
+    "normal": "62c2fa7b2fecbcb64b6968912a6381ce3dc166d56a1d62f5a8d7551db5fd9313e8c7203d996af7d477083756d59af80d06a745f44ab023752cb5b406ed8985e18130ab33362697b0e4e4c763ccb8f676495c222f7fba1e31defa3d5a57efc2e1e9b01a035587d5fb1a38e01d94903d3c3e0ad3360c1d3710acd20b183e31d49f",
+    "jumbled": "498cf1b1ba6f4577effe64151d67469adc30acc325e326207e7d78487085b4162669f82f02f9774c0cc26ae6e1a76f1e266c6a9a8a2f4ffe8d2d676b1ed71cc47195a3f19208998f7d8cdfc0b74d2a96364d733a62b4273c77d9828aa1fa061588a7c4c88dd3d3dde02239557acfaad35c55854f4541e1a1b3bc8c17076e7316"
+   },
+   {
+    "normal": "25c9a138f49b1a537edcf04be34a9851a7af9db6990ed83dd64af3597c04323ea51b0052ad8084a8b9da948d320dadd64f5431e61ddf658d24ae67c22c8d1309131fc00fe7f235734276d38d47f1e191e00c7a1d48af046827591e9733a97fa6b679f3dc601d008285edcbdae69ce8fc1be4aac00ff2711ebd931de518856878f7",
+    "jumbled": "7508a3a146714f229db91b543e240633ed57853f6451c9db6d64c6e86af1b88b28704f608582c53c51ce7d5b8548827a971d2b98d41b7f6258655902440cd66ee11e84dbfac7d2a43696fd0468810a3d9637c3fa58e7d2d341ef250fa09b9fb71a78a41d389370138a55ea58fcde779d714a04e0d30e61dc2d8be0da61cd684509"
+   },
+   {
+    "normal": "3476f21a482ec9378365c8f7393c94e2885315eb4671098b79535e790fe53e29fef2b3766697ac32b4f473f468a008e72389fc03880d780cb07fcfaabe3f1a84b27db59a4a153d882d2b2103596555ed9494c6ac893c49723833ec8926c1039586a7afcf4a0d9c731e985d99589c8bb838e8aaf745533ed9e8ae3a1cd074a51a20da8aba18d1dbebbc862ded42435e92476930d069896cff30eb414f727b89e001afa2fb8dc3436d75a4a6f26572504b192232ecb9f0c02411e52596bc5e9045",
+    "jumbled": "5139912fe8b95492c12731995a0f4478dbeb81ec36653a21bc80d673f3c6a0feef70b6c566f9d34bb726c098648382d105afb19b2b8486b73cbd47a17a0d2d1fd593b14bb9826c5d114b850c6f0cf3083a6f61e38e42713a37ef7997ebd2b376c8a410d797b3932e5a6e39e726b2894ce79604b4ae3c00acaea3be2c1dfe697fa644755102cf9ad78794d0594585494fe38ab56fa6ef3271a68a33481015adf3944c115311421a7dc3ce73ef2abf47e18a6aca7f9dd25a85ce8dbd6f1ad89c8d"
+   }
+  ]
+ },
+ "f4jumble_long": {
+  "source": "https://github.com/zcash/zcash-test-vectors/blob/master/test-vectors/json/f4jumble_long.json (message = bytes(i & 0xFF), jumbled_hash = BLAKE2b-512 of F4Jumble output)",
+  "rows": [
+   {
+    "length": 3246395,
+    "jumbled_hash": "3fc2ecdfb68696571d89e8beddb647e6990b63a0171c36442273d687bd99257ec5002ec8197801b621732d6b05b8d70f688620a4c08873c12e4439a0127dc945"
+   },
+   {
+    "length": 4194368,
+    "jumbled_hash": "a5f18f163e598d4adb6ea7248057e24c1b61f29b33b7abcdabd420a0f2ee6c3ed31394652f28b59c44d3ea9ecf85f4d501e6aac14df288efd62cf80d1829d025"
+   }
+  ]
+ },
+ "unified_address": {
+  "source": "https://github.com/zcash/zcash-test-vectors/blob/master/test-vectors/json/unified_address.json (rows 0-4, 18, 21, 27, 30, 36)",
+  "rows": [
+   {
+    "p2pkh_bytes": "7bb83570b8fae146e03c5331a020b1e0892f631d",
+    "p2sh_bytes": null,
+    "sapling_raw_addr": "d8ef8293d26de832e7193f296ba1922d90f122c6135bc231eebd91efdb03b1a8606771cd4fd6480574d43e",
+    "orchard_raw_addr": null,
+    "unknown_typecode": null,
+    "unknown_bytes": null,
+    "unified_addr": "u1l8xunezsvhq8fgzfl7404m450nwnd76zshscn6nfys7vyz2ywyh4cc5daaq0c7q2su5lqfh23sp7fkf3kt27ve5948mzpfdvckzaect2jtte308mkwlycj2u0eac077wu70vqcetkxf",
+    "account": 0,
+    "diversifier_index": 0
+   },
+   {
+    "p2pkh_bytes": "a7244a362f49f29644a955cf0039b88a61657861",
+    "p2sh_bytes": null,
+    "sapling_raw_addr": "435b0bbc95b5b7d52531a3944f2b85603ee22aaf850963bc156eb561edf2cbe7cf0e770e393ae5d7049026",
+    "orchard_raw_addr": null,
+    "unknown_typecode": null,
+    "unknown_bytes": null,
+    "unified_addr": "u1fl5mprj0t9p4jg92hjjy8q5myvwc60c9wv0xachauqpn3c3k4xwzlaueafq27dcg7tzzzaz5jl8tyj93wgs983y0jq0qfhzu6n4r8rakpv5f4gg2lrw4z6pyqqcrcqx04d38yunc6je",
+    "account": 0,
+    "diversifier_index": 3
+   },
+   {
+    "p2pkh_bytes": "e256dcb03e05dde7c91212b47a7461311c415059",
+    "p2sh_bytes": null,
+    "sapling_raw_addr": "69a25a38699708e5f6e76e54e6a7a2ab84dcf288df0d1f2563670168d6c44ace0ef11155c60d5c225e9dec",
+    "orchard_raw_addr": null,
+    "unknown_typecode": null,
+    "unknown_bytes": null,
+    "unified_addr": "u1qxqf8ctkxlsdh7xdcgkdtyw4mku7dxma8tsz45xd6ttgs322gdk7kazg3sdn52z7na3tzcrzf7lt3xrdtfp9d4pccderalchvvxk8hghduxrky5guzqlw65fmgp6x7aj4k8v5jkgwuw",
+    "account": 0,
+    "diversifier_index": 4
+   },
+   {
+    "p2pkh_bytes": "cad268758c5e71493066446b98e71df9d1d6a5ca",
+    "p2sh_bytes": null,
+    "sapling_raw_addr": "9f6e0bf90a18fc0b9b83ae9f23ad4358648638482b5def8975635b66fd8a708335f9235a3186ec0f033f84",
+    "orchard_raw_addr": "cecbe5e689a453a3fe10ccf7617e6c1fb382819d7fc9200a1f42092ac84a30378f8c1fb90dff71a6d5042d",
+    "unknown_typecode": null,
+    "unknown_bytes": null,
+    "unified_addr": "u1pg2aaph7jp8rpf6yhsza25722sg5fcn3vaca6ze27hqjw7jvvhhuxkpcg0ge9xh6drsgdkda8qjq5chpehkcpxf87rnjryjqwymdheptpvnljqqrjqzjwkc2ma6hcq666kgwfytxwac8eyex6ndgr6ezte66706e3vaqrd25dzvzkc69kw0jgywtd0cmq52q5lkw6uh7hyvzjse8ksx",
+    "account": 1,
+    "diversifier_index": 3
+   },
+   {
+    "p2pkh_bytes": "8d653347a0fd3cd0842a790a5eaf89d8e3854659",
+    "p2sh_bytes": null,
+    "sapling_raw_addr": "e1adf156a07d56bcac91bdb2f7bb3ea7c44569dcfee54273c09e8065807b6823faa94a77219554d0f6e017",
+    "orchard_raw_addr": "24f8a60cbd97e012618d56054ad39241411a28fdd50ee35efa91152f60d5fa21172e5d458ddbcb6b709896",
+    "unknown_typecode": null,
+    "unknown_bytes": null,
+    "unified_addr": "u19mzuf4l37ny393m59v4mxx4t3uyxkh7qpqjdfvlfk9f504cv9w4fpl7cql0kqvssz8jay8mgl8lnrtvg6yzh9pranjj963acc3h2z2qt7007du0lsmdf862dyy40c3wmt0kq35k5z836tfljgzsqtdsccchayfjpygqzkx24l77ga3ngfgskqddyepz8we7ny4ggmt7q48cgvgu57mz",
+    "account": 1,
+    "diversifier_index": 7
+   },
+   {
+    "p2pkh_bytes": "06974d8bcd8ba8ef89ce36a653d93868251c2e3d",
+    "p2sh_bytes": null,
+    "sapling_raw_addr": null,
+    "orchard_raw_addr": "3c40246912b6efefab9a55244ac2c174e1a9f8c0bc0fd526933963c6ecb9b84ec8b0f6b40dc858fa23c72b",
+    "unknown_typecode": 65532,
+    "unknown_bytes": "d56a1d62f5a8d7551db5fd9313e8c7203d996af7d477083756d59af80d06a745f44ab023752cb5b406ed8985e18130ab33362697b0e4e4c763ccb8f676495c222f7fba1e31defa3d5a57efc2e1e9b01a035587d5fb1a38e01d94903d3c3e0ad3360c1d3710acd20b183e31d49f25c9a138f49b1a537edcf04be34a9851a7af9db6990ed83dd64af3597c04323ea51b0052ad8084a8b9da948d320dadd64f5431e61ddf658d24ae67c22c8d13",
+    "unified_addr": "u1en8ysypun4gdkdnu8zqqg6k73ankr9ffwfzg08wtzg9z939w0wupewemfrc8a630e8gc4uqucym0l4v44fszy3et4veyypt3jsyp0whfpfsn2lw30kj8nepe6wvvasf00wklh85u9v8glqndupmamk9z2ja9sanf70pp4yxvkt3dmyzxa0kkhv2c9pxmkghrxqk0590azvya3nzrtevj449nu3laskrhf7c7nj9cyw7ty38mccg4znrr876guu6pzndx7ngwzhmlsn8d89saf5araaacrhr9958xr6z23mj4qtzzn98whdpu8u7n8fhf5d2vypljda62q73du44sf0e0kxmq3gvgkta0qqgq9w6r403gc5jz2any02etmwlttkv84hgh95czhdf2jugk3u36ke0kchcthg240",
+    "account": 6,
+    "diversifier_index": 0
+   },
+   {
+    "p2pkh_bytes": null,
+    "p2sh_bytes": null,
+    "sapling_raw_addr": "da2672c010f7364df6fad49dd39be0e4d4be73c45e239448fcc385cc68094bf36ddbc4ec0219b567955556",
+    "orchard_raw_addr": null,
+    "unknown_typecode": 65533,
+    "unknown_bytes": "d17d19f3355bcf73cecb8cb8a5da01307152f13936a270572670dc82d39026c6cb4cd4b0f7f5aa2a4f5a5341ec5dd715406f2fdd2afa733f5f641c8c21862a1bafce2609d9eecfa158cfb5cd79f88008e315dc7d8388e76c1782fd2795d18a763624c25fa959cc97489ce75745824b77868c53239cfbdf73ca",
+    "unified_addr": "u1sem2gcey0emntrvxyjv8hyhq0w5fr4sxaj3cppgrfqgg6laydh8m78gy2cw2p54zzak3alnnsx4xjuhazpkrfcd90wl0c7ldj6y095hh5j6j2evry9vg5jqp4dyqpwqeryu7pes4sxyyyqwn6egs5daxk4473v9xpgzrwv5n0tvs93nlj4xpphq4vs2w8um9ph7zkte08t7fa509mnrt9apuhr22xq34mp2svjnq6rvfn0hg6lkehxtlj39vgjxjlkjfhx8rw2f02ckq8k5szcxsnhkgr2cqlmf2udl2gqdqr5t6",
+    "account": 7,
+    "diversifier_index": 1
+   },
+   {
+    "p2pkh_bytes": null,
+    "p2sh_bytes": null,
+    "sapling_raw_addr": null,
+    "orchard_raw_addr": "e340636542ece1c81285ed4eab448adbb5a8c0f4d386eeff337e88e6915f6c3ec1b6ea835a88d56612d2bd",
+    "unknown_typecode": null,
+    "unknown_bytes": null,
+    "unified_addr": "u1ddnjsdcpm36r6aq79n3s68shjweksnmwtdltrh046s8m6xcws9ygyawalxx8n6hg6vegk0wh8zjnafxgh6msppjsljvyt0ynece3lvm0",
+    "account": 9,
+    "diversifier_index": 0
+   },
+   {
+    "p2pkh_bytes": null,
+    "p2sh_bytes": null,
+    "sapling_raw_addr": "99ae333db1074fca1a6a94bed3ea548c1db2512dfbe75af9e84c162260b4813bb6bdb4443969daa5713ff1",
+    "orchard_raw_addr": "cdf7fed0d0822fd849cffb20a4d5ee701ad8141e66d81ddfabf87875117c05092240603c546b8dc187cd8c",
+    "unknown_typecode": 65532,
+    "unknown_bytes": "657b43ee8da645443814cc7329f3e9b4e54c236c29af3923101756d9fa4bd0f7d2ddaacb6b0f86a2658e0a07a05ac5b950051cd24c47a88d13d659ba2a46ca1830816d09cd7646f76f716abec5de",
+    "unified_addr": "u1xdrenc94696j8clxa2xnkdg8xd5t3y8s24urctyxu87vggv0u46qr4lkpnh7gqqdev9wwugt6xkv8c8du8ufhfl8nfjnzusf6cw20wpm85hlshmnmj2lkyhka9rua7qw7kr0xeajk7y2rlsuwl6z6l5l3wq3v6rrqt9e8zy7sc7pww45jznrj4xy6h9rp4kjy5xtl5upr30u4cyk58kv3t80k3p8w97k3e345h7avmjylxakx6sgyk5ss8th5kqay50ewav62eeep7tghzejaflsdstpwz55haex398jqpq27007me2",
+    "account": 10,
+    "diversifier_index": 0
+   },
+   {
+    "p2pkh_bytes": null,
+    "p2sh_bytes": null,
+    "sapling_raw_addr": null,
+    "orchard_raw_addr": "6ed96d65379d5ece656901f5cb20cf554ce18600d4a1edcf6812f4459d7ff73cf2b88cd8476b75e8c08d28",
+    "unknown_typecode": 65535,
+    "unknown_bytes": "34d6e84bf59c1e04619a7c23a996941d889e4622a9b9b1d59d5e319094318cd405ba27b7e2c084762d31453ec4549a4d97729d033460fcf89d6494f2ffd789e98082ea5ce9534b3acd60fe49e37e4f666931677319ed89f85588741b3128901a93bd78e4be0225a9e2692c77c969ed0176bdf9555948cbd5a332d045de6ba6bf4490adfe7444cd467a09075417fcc0062e49f008c51ad4227439c1b4476ccd8e97862dab7be1e8d399c05ef27c6e22ee273e15786e394c8f1be31682a30147963ac8da8d41d804258426a3f70289b8ad19d8de13be4eebe3bd4c8a6f55d6e0c373",
+    "unified_addr": "u1uehkuaq6rpfgt4ed5zpvhczg9apgpmyk5eq9qg23j8w7jxkhdnqzacte6gu8zgzfzgxy48ryzus3wnkhfxrxmlhs34xde3f34uxcnv3y6dsgj288vu56xs9f6ghvqsgkhuwtz4kkfxj8pa27v5p3ttlst340zvwx9nj6s0zw8p3wwk3zh37dwc7znqz52gj2fpaapzxzyagah0aeyxwa9fxxvyyj6w989v96ymsgf7s8s6ej9346p60fcjzzynvf9rmxevumdvt8l9mvhdfz4u5j4h7e0zjr2sde7fu7z9s02447qg6qzllm22egnx6ej6qczkkk2ygvpy08un9ggp853sddp6vskrlar6sygxec5f6c2t2eu9zmc728esy4sj9z853gxuplr6hw7lpcwzk20d85vuflnhlfv8nr3020r0v9z83ryudsyjv66rttxq2cscqlrdxakrmpjptzcf",
+    "account": 12,
+    "diversifier_index": 0
+   }
+  ]
+ },
+ "unified_full_viewing_keys": {
+  "source": "https://github.com/zcash/zcash-test-vectors/blob/master/test-vectors/json/unified_full_viewing_keys.json (rows 0-4, 9, 13)",
+  "rows": [
+   {
+    "t_key_bytes": "9ba0439c6a2d3d903883d4537c362288626da62c6299012e362d8fb6efebab4702ed638532c475f67400350fb1d6eda559cdc289a19b4319eb175140aa86893836",
+    "sapling_fvk_bytes": null,
+    "orchard_fvk_bytes": "7648764a4567b7165410bc313f922b72fa34153dcad112a3971620240ffbf30d7f19edb9f295cdf160be1863b41c96312daf7273ba01198f5066f28629b56f17e4ab726579eea0fb19ab5ae2b8889ce455c79c5959bfda796823ee805c794814",
+    "unknown_fvk_typecode": 65533,
+    "unknown_fvk_bytes": "f6ee6921481cdd86b3cc4318d9614fc820905d042bb1ef9ca3f24988c7b3534201cfb1cd8dbf69b8250c18ef41294ca97993db546c1fe0",
+    "unified_fvk": "uview1cgrqnry478ckvpr0f580t6fsahp0a5mj2e9xl7hv2d2jd4ldzy449mwwk2l9yeuts85wjls6hjtghdsy5vhhvmjdw3jxl3cxhrg3vs296a3czazrycrr5cywjhwc5c3ztfyjdhmz0exvzzeyejamyp0cr9z8f9wj0953fzht0m4lenk94t70ruwgjxag2tvp63wn9ftzhtkh20gyre3w5s24f6wlgqxnjh40gd2lxe75sf3z8h5y2x0atpxcyf9t3em4h0evvsftluruqne6w4sm066sw0qe5y8qg423grple5fftxrqyy7xmqmatv7nzd7tcjadu8f7mqz4l83jsyxy4t8pkayytyk7nrp467ds85knekdkvnd7hqkfer8mnqd7pv",
+    "account": 0
+   },
+   {
+    "t_key_bytes": "fa9291b353be21ac452f85cb96e4fc978d352e34c5c0259ac28d0beab1b8e29803fc399e613d010865d5a1fa8765b7109f9db1ed56218983f9bd54b8c712478829",
+    "sapling_fvk_bytes": null,
+    "orchard_fvk_bytes": "b5523cae2a454d3dbcd88b8cebf4c4336db6f906264af982ab4dd4a797dd6f051a139b42cd6e6378ba7c9c7ae0a52dc311fd0a92730e56834c0ab07a99cea50b1160f497b619794819d5f654c57a60ed9e5358fb55aea05bac7133ee381a4324",
+    "unknown_fvk_typecode": 65530,
+    "unknown_fvk_bytes": null,
+    "unified_fvk": "uview1672278wdrucacpeujnzt2tuhtdlj5e6ecjlgl72ul9rtud4ycnjactva9clneg2q39sva69kdx5frq0f4h7pk9y40zl3pgjffff9d6n0fxvjhpsk66zx5g5336hf8qrr3q0whm9tt5m58j8gssnykts6rsyl0e6hwulqr7wn6zyjt57d8us0ydqh722xcsg8vnr0sssczrdwk7mv5meheqg3r0try3druwk8cyeykzy86gucu2jmttvvzxcetclmkulq3ulrppfnd50zwplkvd5eqldmsw9c3ujws0fv",
+    "account": 1
+   },
+   {
+    "t_key_bytes": "f6a704fc093882166a88eeb243e2658f0eb7b5b7943ce47c3924c67c96474cea029f1794895562430d5dc8be5e88cfeee3261d6be4e6eb5b238ecc9e7ebdeb1bf0",
+    "sapling_fvk_bytes": "0fec4a4553bde5638ff97ac262635ddce4fd10e9b9eedb3bf2b60a4cb01730e1971db5d0921a68a3e4d78379076f47fb26388a874a16c14dd21cacfc0f14475e4381ed27a5002ea7a9c87339d66ba14675e7f806d9580b2e71c4d166c15243a57b2ce29b1c441fb68534de0441e5d75c2da24667372d9ae6db6cf63693f44d86",
+    "orchard_fvk_bytes": null,
+    "unknown_fvk_typecode": 65530,
+    "unknown_fvk_bytes": null,
+    "unified_fvk": "uview18jpf4cjyt5nfa747ua4sawtv9cppl8g576a4utmtslvenzm2ajyefz2fye2w7ljjm63f6r903fuhdm6fmvg3dnpgxw07tllfq7hcede8qyl2fanaarvsm8d0trz5ckc7k47dne78mfw5lrkgc883akkaw2vt37cdmvy6snapxufr857r5p9vmf9jx3s00w73we6fz4w49yy9wdc3u92krx0vs05t3c4r6favdtg9uj2tqs94skm5xdn9q4vpwgfmkcgwl3c8sj4epph8f69839q8p7pt86xvd5ejs7k87dn3tlwfenzqzlhalm7vwwaqy56mmdysdnqemmses6s653n6xq4",
+    "account": 2
+   },
+   {
+    "t_key_bytes": "3ebe46d6204feeb43bd83511cd816134c2f03d8582c664318cc60063eca38a04020f8aed7690bc84e3fa6510c362bb9290904b6ff5b75e4e5ca6de821bf3389fae",
+    "sapling_fvk_bytes": "507cc7052c6a80b54f01eb8ffb6aed4e3d5ecc50f3447076612df3412d098256ac7767bd7c7b3e6705bc39c86a22800e76cd503258d9fa8fb8b28b719e98362bc697040a0f00c948ef2e110cb09bee90a4a7ebe424b058ec9d97272f9d4f9d687da2f89c201c6f5fa2ac7a7bf73ee32344d13d6f89e8960452613212fe98d0cc",
+    "orchard_fvk_bytes": null,
+    "unknown_fvk_typecode": 65534,
+    "unknown_fvk_bytes": null,
+    "unified_fvk": "uview1aqjrk6swt0f8w23ev5gumkz3dn99097fa2ne8gpmtra7z0lt2xv8qp7vzvfgfxmcdzy8jtpftdujuvm7plle92476vws0m95zlffyp7rr0v2rzv6nyhrvh60at9qqswtj8yl44vt9gdwusz5l6p2dzczrm5zml3uqcudg9eeac4rg0v9yehquzh4x4l3wrc67mqu2uvqwt044jsvhv78hu5ghxtd7reycf3lwurxgyr5r872sssj8h6mr4crwc09n0d68c0ylswhxwy6k05vrk0t63k6ydcv578v8y4znastxpnrgwh0pa2hx7g9pr2z7dmwwwtfgcv3lyraxyt9s3eag3h",
+    "account": 3
+   },
+   {
+    "t_key_bytes": "934d5c7b67ecebc7fe717ffba06f30973ecdb4735dd8c8173528c357ec23311f039efddc9cc1bf9f4214a09a7f0188540789b26197cdededc993be5381587f79de",
+    "sapling_fvk_bytes": null,
+    "orchard_fvk_bytes": "0572a55aa8d307c5be909a8f4ae2d9307292b9f7ba7ba7657193fbfa3cba7104cab2e3d78fb6bcb1c824f0b61c08185c0efb62e502dea31ec88145d295be4214a0b79dd0caa56c5fb2a53b78597c1be7663c5191fe1542e72d903273e653d901",
+    "unknown_fvk_typecode": 65533,
+    "unknown_fvk_bytes": null,
+    "unified_fvk": "uview19emmwhm9qyrg3l3twe4l5x0dm4ur6q4nvs7w6mgurkk56nyzqr6j86fg6kwnsh0mah9q54gynmkxfasseck4k8pdvgsx8v2u8jdn08j8msrsnzphrhev8cq0scma9z3kkype8m6jmgjay6ncet9jjlpskzvyzxczfhhtvj47zze0ctrk3pa89j6cnmndn6ncrvfmms4h0s234pf6zmtt6njysvlqm5m44rv04g6d059gj8v3xdr5p2d3rnplm7hzmljjn8t5k89djpyl8r23gwswwyh03lvg6g8u4pan",
+    "account": 4
+   },
+   {
+    "t_key_bytes": "b60895766bdad050ed932d0099832255dc0966eab8f98a3b1577f450f226a9410295599fc048f2181156f9e453735d989eb61623f6eee8a060b8f3fa59666cdfe1",
+    "sapling_fvk_bytes": "65aeee89ce971199487ac959c2960cee07477bad7d07a4c71a363894d671edc7090213b1b25d74d9d07cbe5b5034248bad5bc5394972c8532ea24b3f3887f9e6d312ca8ed244af57ce0412209ba3d537bcac08bf7f64744100dafac55fb25629204f19a123bdbbba7159510e52376938fb893ebdadde04d5f0646a3ad0f4cbc6",
+    "orchard_fvk_bytes": "20f8c2edbe19901c0d1b5cc7ab185e67354511bfc5174fe6bc0e6362c5880b28fabbf237258f8d03b200ad7fe0f3fa7e80e628f2b745dc9983b038c3a81f8237b6654db322e68436a972c6d3bc56e5560fb8658055524a11d6ee62e5a7d7a516",
+    "unknown_fvk_typecode": 65531,
+    "unknown_fvk_bytes": null,
+    "unified_fvk": "uview1qtdjghnl06nh4tuypvextrazr9uxes52h64wgh7xkwpf5ahvugkaevdswnryh83fwevdwr905f9gqgm7vx70q7p8grl6cj99zmhjmn7phge5qmp97fy04544kcey9m48yyrdqakl86azp44jmweyn9yy70qhjp0rdyq0j34umhahesy6tsu78syu2s92gwcgexkk53qktsk4cuk85maezc0xqrx2ky779mgx047206wnq9vs4jvquf6z79v4d86x0hn2gfj3pe7nhusw5n4ryq3u4urs2k9d0y4lnhxzrdvhsgext5vc26fgt7zpr67vgdn9rlgnv9mkcnnj8pcxe70z4ktvef7mfp235frwavsp49pf0gcz0yxjhdgw3tf9l2eq6pm3vch44xtu3nsdwr6nfuus7887r2hdfrsny40sjx74cc5k500x009q0gv222af5plg7acngnc96apy696q3fyr34zgk6lfey0948tkrkn7cyr6v5e8",
+    "account": 9
+   },
+   {
+    "t_key_bytes": "6f5ea3456800b2fcd67d451af033ac9e0978ceed3b4dc656c420fe6a313a040f03f9d51fdf9593ab447a1bc8a8ee8ee802ce85efbe7d2d0b3c2b9d15682a1d7ec0",
+    "sapling_fvk_bytes": null,
+    "orchard_fvk_bytes": "310e66c574051ac9d885f9fe9a4a7c0c76f32c60258e75a091b86117a733d024ae45b81a071cddb7e1095da271a20cd62a7e85e57167d10cc0aaf2e9fb081b3f47dbb1af9421a75be2ca3bac8b86a60ae8fe9af14f893c0c5714319b2a0b1f23",
+    "unknown_fvk_typecode": 65533,
+    "unknown_fvk_bytes": "91e00c7a1d48af046827591e9733a97fa6b679f3dc601d008285edcbdae69ce8fc1be4aac00ff2711ebd931de518856878f73476f21a482ec9378365c8f7393c94e2885315eb4671098b79535e790fe53e29fef2b3766697ac32b4f473f468a008e72389fc03880d780cb07fcfaabe3f1a84b27db59a4a153d882d2b2103596555ed9494c6ac893c49723833ec8926c1",
+    "unified_fvk": "uview1unwwq6rjtxhw7nhqp9grelqhdgdtg0zs8npa2dl92wmkspjxq50usmlhvjkjln2mnre5td82uvjz03039fppk0kh68l5krg5v3e0jpgdaz08qhlr2nad9g99f60xydehl76g85hvf0e2ayue9qvuu2ltymq5dm02hdy06hr39sj3pe0pfw3ghvrvlrf0psav8xv2qshzrcm72azxdaswqxgy2wyd2ur983vcxwldyfa0hkq6jqz4ld62mvudmhp37c73e78hd0c6zaf35yh2ga38h6qc0sn67c4uh823e0j7kzy3vlt3j44r9uzm3ajygdr84cm9jgyls7aqqs7xa6fzvu2998fkjgpm2pwgrpzprwvp9yh4eyzc523zegrp00qpfv3weyn4lssv4skwun9p9ghmuz0004ztgt3zerf9cldfjrpcxa0gzmp6faym688dqru50z9frvm8wr3awxw6je67fsu9983d62darra6dtwvtcc8vuse37zshng62jfydzsj294mafgtth40y",
+    "account": 13
+   }
+  ]
+ },
+ "unified_incoming_viewing_keys": {
+  "source": "https://github.com/zcash/zcash-test-vectors/blob/master/test-vectors/json/unified_incoming_viewing_keys.json (rows 0-4, 9, 13)",
+  "rows": [
+   {
+    "t_key_bytes": "42d67b570a664b8dc3cebb8f0af4243ff9e7e6e8d086084e2325678803b142d10387eba04dbfb406b2b2f046e661408459bc3d1e0e7aa0f147043b076d00d5e111",
+    "sapling_ivk_bytes": null,
+    "orchard_ivk_bytes": "aa47607810549c231e0e8415d5b932a7c9d9798ff11ecb9ca9dd892b9a43b23025b7227d3c54b8cdd380a2c64bcd461aca877bfa37b360f3fe69717bf31bc401",
+    "unknown_ivk_typecode": 65533,
+    "unknown_ivk_bytes": "f6ee6921481cdd86b3cc4318d9614fc820905d042bb1ef9ca3f24988c7b3534201cfb1cd8dbf69b8250c18ef41294ca97993db546c1fe0",
+    "unified_ivk": "uivk1djetqg3fws7y7qu5tekynvcdhz69gsyq07ewvppmzxdqhpfzdgmx8urnkqzv7ylz78ez43ux266pqjhecd59fzhn7wpe6zarnzh804hjtkyad25ryqla5pnc8p5wdl3phj9fczhz64zprun3ux7y9jc08567xryumuz59rjmg4uuflpjqwnq0j0tzce0x74t4tv3gfjq7nczkawxy6y7hse733ae3vw7qfjd0ss0pytvezxp42p6rrpzeh6t2zrz7zpjk0xhngcm6gwdppxs58jkx56gsfflugehf5vjlmu7vj3393gj6u37wenavtqyhdvcdeaj86s6jczl4zq",
+    "account": 0
+   },
+   {
+    "t_key_bytes": "37a637e240128072ffe346f30d408860ab46ef542e30e31f3c0e589aee53f2c403744abcc9f8fa78571b5854068e2716976fb97d296e8720af3701e411fca2fc03",
+    "sapling_ivk_bytes": null,
+    "orchard_ivk_bytes": "dcb06b72b9bbaa7fac4a1fc8cbe121014516abb7481401228948d1b432821005939a2cad3f53d2cd03252b0c30123988d04cdcd090413700b0b9885696fe3219",
+    "unknown_ivk_typecode": 65530,
+    "unknown_ivk_bytes": null,
+    "unified_ivk": "uivk1ctq5evjm2yr52k4zpdf4swtea4f8p6f3p9vh2pa7tsd8vafqj6rac5mj0kfupwj9es20spcfm66jh4yuh4xnazd28rapk2dj9w3g20rq7hc693mmzltf45au69ychg3jld36nm7uemz2lf45s4x5tf6hjzsghe5eugku2r3w9juj0t8yrwpv398djsf0vm6trg9nkcdtv7v6yzgwgn06w5hktgnxe2empdcquwld5m43kqcpcw9qv",
+    "account": 1
+   },
+   {
+    "t_key_bytes": "337990744a6a643b895f714715b5e059b7807716d715f91812d26dcbf87fa3b6027f09e81a920cec15908be8c95d74f061f25698f8df46b9480777877aff5aa12b",
+    "sapling_ivk_bytes": "7b2ce29b1c441fb68534de0441e5d75c2da24667372d9ae6db6cf63693f44d86bcc4dc4510f83aef5a266ca049e832eb81f06c8a410be94613c267c8fd87b407",
+    "orchard_ivk_bytes": null,
+    "unknown_ivk_typecode": 65530,
+    "unknown_ivk_bytes": null,
+    "unified_ivk": "uivk1dtzc2ay3jnzjtk93tsqxqn0fnef75lvpv3qc2zdtn6fxvjh3q2pz5r9ehd2c3mycen6mjh55kag3u936y8qzsr2wnvm4gtc76tg3s93cmre204ttjeunpc8ud9zq6w7z4kz27xhf2lwsu4cllk2me9ux84rtswhqstue8garyxz4x7fxmtye26udl34qexn9ykjpdd25mxgsvlj57yjljhaz8eurdf6umkc6mk6780m8y8qnnj683",
+    "account": 2
+   },
+   {
+    "t_key_bytes": "daae5df91a1ef13f87a15522039618732fe838e2d08731c9e2eef31fcb12f8b50397a45934c752be23b170d8cbe60903917b9d1eea06eba205a9bac2d1d1fbadb5",
+    "sapling_ivk_bytes": "7da2f89c201c6f5fa2ac7a7bf73ee32344d13d6f89e8960452613212fe98d0ccef5f815d91a614121a5fb0aa6222c1f4c1d01e103115e4977c3be2d61ee50606",
+    "orchard_ivk_bytes": null,
+    "unknown_ivk_typecode": 65534,
+    "unknown_ivk_bytes": null,
+    "unified_ivk": "uivk1uldmvh8ggsqj50kncwmzf5g9wtawtxz2ylpnj32dv4cfwg7329ae39fxw9fqvtuhr3h0newvr3lajq6rwdspv4fd3xq7swhhyfm52kmctndn3wpgsxse7cx2acta75tvlzzv58hx52um2qe0p8hywml4geklwg2kf23wavakrlqa9sgwzc37ej2krs6c5j5x2athd2aevywdg2gkpugts5n0f7yn579gedr42p96jut69aqtu3hyh",
+    "account": 3
+   },
+   {
+    "t_key_bytes": "cec5ff35a0d7a907308242290096df9c8329f8967a3aa8e3c5b870a76204e0e6030f4fd21eacfed91ddd469b76aef9ae9234e9cd2882e7a4b0207012ad3838b24d",
+    "sapling_ivk_bytes": null,
+    "orchard_ivk_bytes": "8ad93cb898ca518f9b104752e92dd888f0cfefa89e961424fc238ff81eea51a2cc2321ff81d085ca03f0d46891521433e459165f1eb1712633bdfea6ea028131",
+    "unknown_ivk_typecode": 65533,
+    "unknown_ivk_bytes": null,
+    "unified_ivk": "uivk1tm6fujj8k90lvts72davkt8nd6pucrp3jhr76zc7n5arws4a6vn7w0wrj47mtlrjuve6tc7vfp398wdxt0mc7g0xl6y73pu8lzvyglh0a2q9lae6ax0ek8fjl33dfvhnj9uhwqdefvaukw0j06hmga3zs433sdgnlvz6qpnqq3wx33tavd5fcqd5wsrg0tk6nk2el3s5tq7z9h9gla9yct59eaaztrhy7jazpf97fsc795snytwnl",
+    "account": 4
+   },
+   {
+    "t_key_bytes": "ff43d48ff8be7faa6229adb478d8f3974c2f7fc6dc288b5febe88b8f92e239cb03bb94c3164cbcd022fb055e9cb0755b065e60d8fbf30dd91513428a6ee17fa720",
+    "sapling_ivk_bytes": "204f19a123bdbbba7159510e52376938fb893ebdadde04d5f0646a3ad0f4cbc67c74277a2206cf8ecbfc565cfb44765a6fbf3b66069f9d75b914c01345af8702",
+    "orchard_ivk_bytes": "82cc9d79742fe5ae9a142b9336a98677b154fe20401eb18998dbed915b0453ce6eb1b28062dbe644840487082089bf08e1f549a53226084252f9a7f98e41e820",
+    "unknown_ivk_typecode": 65531,
+    "unknown_ivk_bytes": null,
+    "unified_ivk": "uivk1uy0jwv5l3h2us3ymnpxz4hxjkv24fm86xwyktq54y55nl0cwnvdpuh7m8f3p85et5u86wqw433lzj0seu2senvxnykdy54hpdlgq3m0vv4sn0n9e9g7en87esw6e9szn5d7kqmqutx9lt9czetl54gl5fznxh5z3h0599mjsncu32fdmrv2uf9j3eyg4m4wzdqxlukhumxspfdsg8sq57n37wqajvpgs57vxu60g99qe3wj92at9jjdl46mm9fxhqnjrg947rml22qzfxqerpawwdm44q2k20e57752th4vrx7xdjqkzs635y8ygwamc9nlrwy4djp4znlladgrv0xrx9xggtc",
+    "account": 9
+   },
+   {
+    "t_key_bytes": "13033bdea8c619d5a261d61a01fbf37e36500fdfc2aa0eeb5c03656ed3c433ab03294022bbb5c0a00796b4861b52cc716ff2703d35310d8f44a20855bb198aeb76",
+    "sapling_ivk_bytes": null,
+    "orchard_ivk_bytes": "b6438009b399eaad1eb18669a1ebf8e9242d46d8c4dcc4060d82bad1cbb16830fe30a5730c3820a56a2b7ba79b52e8d0e58706580d19b02aa7bcedf4eeea000e",
+    "unknown_ivk_typecode": 65533,
+    "unknown_ivk_bytes": "91e00c7a1d48af046827591e9733a97fa6b679f3dc601d008285edcbdae69ce8fc1be4aac00ff2711ebd931de518856878f73476f21a482ec9378365c8f7393c94e2885315eb4671098b79535e790fe53e29fef2b3766697ac32b4f473f468a008e72389fc03880d780cb07fcfaabe3f1a84b27db59a4a153d882d2b2103596555ed9494c6ac893c49723833ec8926c1",
+    "unified_ivk": "uivk1v756uxuu6amgn5axxm7er4zeag3hudhf3zrd9lcs28nvkchr942da2n6mq5vprgxl5k22tnsz56dc7f2v5xxyfrzt7jzla0kps5n6436z5fr0c30qhn94g7x5wnra9eu0rcpxrjgpvd4klr2rg5gnvt393szhvm9a8vj0epqlk3h2svk9zeaa0r8xw329ptxem7eh3t83pqashpchx7gga8lq2h0fd77q9udyyy0z2xsdr5zywja9wyvwt9mzcpp2ea9w306j6arthfvfr4q6nfqz6q9s654hazmk2q2ce58wmy0az4gdjar9yvrg3zyd4a97nz89k5md4ejcwjtlkjg67ntdshku9nstlnlr0ktp37yx3up5ka7pcqrpdkdyr5wec9fv5rsfwrgm7x26we5wpkqk3tskj2sffh8x9jqzdx9msswwgdaqz4qy7znw27p58m7pca7y2rrnyqfxy42m3zqvcfhsa",
+    "account": 13
+   }
+  ]
+ }
+}
